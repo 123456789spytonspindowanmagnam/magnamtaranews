@@ -1,0 +1,2 @@
+# magnamtaranews
+News
